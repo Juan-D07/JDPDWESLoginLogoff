@@ -72,7 +72,7 @@ if (isset($_REQUEST['registrarse'])) {
             <address>
                 <p class="foo-txt">
                     © 2026 <span ><a class="miweb-link" href="../JDPDWESProyectoDWES/indexProyectoDWES.php" >Juan Miguel Dominguez</a></span> Todos los derechos reservados.
-                    <a href="https://github.com/Juan-D07/JDPDWESLoginLogoffTema5" target="_blank"> <img class="github" src="webroot/images/github.png"  alt="Github logo"/></a>
+                    <a href="https://github.com/Juan-D07/JDPDWESLoginLogoff" target="_blank"> <img class="github" src="webroot/images/github.png"  alt="Github logo"/></a>
                 </p>
             </address>
         </footer>
