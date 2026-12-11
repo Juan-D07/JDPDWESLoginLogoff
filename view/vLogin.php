@@ -1,7 +1,20 @@
-<?php
 
-/* 
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Scripting/EmptyPHP.php to edit this template
- */
+<div class="container">
 
+    <h3>Inicia session </h3>
+    <form action="<?php echo $_SERVER['PHP_SELF'] ?>" method="post" novalidate>
+
+        <label for="usuario" >Usuario:</label>
+        <input type="text" name="usuario" id="usuario" value="<?php echo!empty($_REQUEST["usuario"]) ? $_REQUEST["usuario"] : '' ?>"/>
+        <?php echo!empty($aError["usuario"]) ? "<span style='color:red;'>" . $aError['usuario'] . "</span>" : '' ?>
+        <br/><br/>
+
+        <label for="contrasena" >Contrasena:</label>
+        <input type="password" name="contrasena" id="contrasena" value="<?php echo!empty($_REQUEST["contrasena"]) ? $_REQUEST["contrasena"] : '' ?>"/>
+        <?php echo!empty($aError["contrasena"]) ? "<br/><br/><span style='color:red;'>" . $aError['contrasena'] . "</span>" : '' ?>
+        <br/>
+        <input type="submit" name="login" id="login" value="Log in"/>
+        <input type="submit" name="cancelar" id="cancelar" value="Cancelar"/>
+        <br/>
+    </form> 
+</div>

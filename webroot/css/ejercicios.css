@@ -98,6 +98,10 @@
         align-content: center;
         text-align: center
     }
+    
+    .detalle{
+        text-align: left;
+    }
 
 
     input[type="submit"]{
