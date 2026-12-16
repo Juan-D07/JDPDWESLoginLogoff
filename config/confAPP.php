@@ -4,8 +4,12 @@
 $aControladores = [
     'inicioPublico' => 'controller/cInicioPublico.php',
     'login' => 'controller/cLogin.php',
+    'registro' => 'controller/cRegistro.php',
     'inicioPrivado' => 'controller/cInicioPrivado.php',
     'detalle' => 'controller/cDetalle.php',
+    'miCuenta' => 'controller/cMiCuenta.php',
+    'borrarCuenta' => 'controller/cBorrarCuenta.php',
+    'cambiarPassword' => 'controller/cCambiarPassword.php'
     
 ];
 
@@ -14,9 +18,12 @@ $aVistas = [
     'layout' => 'view/Layout.php',
     'inicioPublico' => 'view/vInicioPublico.php',
     'login' => 'view/vLogin.php',
+    'registro' => 'view/vRegistro.php',
     'inicioPrivado' => 'view/vInicioPrivado.php',
     'detalle' => 'view/vDetalle.php',
-    
+    'miCuenta' => 'view/vMiCuenta.php',
+    'borrarCuenta' => 'view/vBorrarCuenta.php',
+    'cambiarPassword' => 'view/vCambiarPassword.php'
 ];
 
 

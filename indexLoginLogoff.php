@@ -1,5 +1,4 @@
 <?php
-
 // Configuracion de la aplicacion
 require_once 'config/confAPP.php';
 require_once 'config/configDBPDO.php';

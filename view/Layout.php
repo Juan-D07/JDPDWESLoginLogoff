@@ -12,7 +12,7 @@
             <div class="logo">
                 <img src="webroot/images/logoProyectoTema5.png" alt="logo"/>
             </div>
-            <h2> Inicio Publico</h2>
+            <h2>Login - Logoff</h2>
             <?php if ($_SESSION['paginaEnCurso']== 'inicioPublico'){?>
             <div class="idiomaDiv">
                 <form action="<?php echo $_SERVER['PHP_SELF'] ?>" method="POST">

@@ -9,8 +9,9 @@ if (isset($_REQUEST['cerrarSesion'])) {
 }
 // comprueba si el boton editar perfil fue pulsado
 if (isset($_REQUEST['editarPerfil'])) {
-    header("Location: ./editarPerfil.php");
-    exit();
+    $_SESSION['paginaEnCurso']='miCuenta';
+    header("Location: indexLoginLogoff.php");
+    exit;
 }
 // comprueba si el boton entrar detalle fue pulsado
 if (isset($_REQUEST['entrarDetalle'])) {
@@ -31,3 +32,4 @@ else{
 
 // Incluye la vista de la pagina
 require_once $aVistas['layout'];
+?>
