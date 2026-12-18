@@ -2,16 +2,16 @@
 
 class Usuario{
     private $codUsuario;
-    private $passwrod;
+    private $password;
     private $descUsuario;
     private $numAccesos;
     private $fechaHoraUltimaConexion;
     private $fechaHoraUltimaConexionAnterior;
     private $perfil;
     
-    public function __construct($codUsuario, $passwrod, $descUsuario, $numAccesos, $fechaHoraUltimaConexion, $fechaHoraUltimaConexionAnterior, $perfil) {
+    public function __construct($codUsuario, $password, $descUsuario, $numAccesos, $fechaHoraUltimaConexion, $fechaHoraUltimaConexionAnterior, $perfil) {
         $this->codUsuario = $codUsuario;
-        $this->passwrod = $passwrod;
+        $this->password = $password;
         $this->descUsuario = $descUsuario;
         $this->numAccesos = $numAccesos;
         $this->fechaHoraUltimaConexion = $fechaHoraUltimaConexion;
@@ -23,8 +23,8 @@ class Usuario{
         return $this->codUsuario;
     }
 
-    public function getPasswrod() {
-        return $this->passwrod;
+    public function getPassword() {
+        return $this->password;
     }
 
     public function getDescUsuario() {
@@ -51,8 +51,8 @@ class Usuario{
         $this->codUsuario = $codUsuario;
     }
 
-    public function setPasswrod($passwrod): void {
-        $this->passwrod = $passwrod;
+    public function setPassword($password): void {
+        $this->password = $password;
     }
 
     public function setDescUsuario($descUsuario): void {

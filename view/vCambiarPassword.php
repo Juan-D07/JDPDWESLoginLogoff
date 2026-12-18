@@ -18,8 +18,8 @@
             </tr>
         </table>
         <br/>
-        <input type="submit" name="cancelar" id="cancelar" value="Cancelar"/>
         <input type="submit" name="cambiarContrasena" id="cambiarContrasena" value="Cambiar Contraseña"/>
+        <input type="submit" name="cancelar" id="cancelar" value="Cancelar"/>
         <br/>
     </form> 
 </div>

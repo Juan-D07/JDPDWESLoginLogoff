@@ -7,8 +7,8 @@
             permanentemente?
         </h4>
         <br/>
-        <input type="submit" name="cancelar" id="cancelar" value="Cancelar"/>
         <input type="submit" name="eliminar" id="eliminar" value="Eliminar"/>
+        <input type="submit" name="cancelar" id="cancelar" value="Cancelar"/>
         <br/>
     </form> 
 </div>

@@ -26,4 +26,16 @@ $aVistas = [
     'cambiarPassword' => 'view/vCambiarPassword.php'
 ];
 
+//array con los titulos para el layout
+$aTituloLayout=[
+    'inicioPublico' => 'Inicio Publico',
+    'login' => 'Login',
+    'registro' => 'Registro',
+    'inicioPrivado' => 'Inicio Privado',
+    'detalle' => 'Detalle',
+    'miCuenta' => 'Editar Perfil',
+    'borrarCuenta' => 'Eliminar Cuenta',
+    'cambiarPassword' => 'Cambiar Contraseña'
+];
+
 

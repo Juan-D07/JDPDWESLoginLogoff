@@ -15,7 +15,7 @@ if (isset($_REQUEST['cancelar'])) {
 }
 // temporal
 if (isset($_REQUEST['eliminar'])) {
-    $_SESSION['paginaEnCurso']='miCuenta';
+    $_SESSION['paginaEnCurso']='InicioPublico';
     header("Location: indexLoginLogoff.php");
     exit;
 }

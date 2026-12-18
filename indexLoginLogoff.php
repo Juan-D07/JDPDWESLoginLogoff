@@ -1,7 +1,12 @@
 <?php
+
 // Configuracion de la aplicacion
 require_once 'config/confAPP.php';
 require_once 'config/configDBPDO.php';
+require_once 'core/libreriaValidacion.php';
+require_once 'model/UsuarioPDO.php';
+require_once 'model/DBPDO.php';
+require_once 'model/Usuario.php';
 
 //iniciar o reanudar sesion
 session_start();
