@@ -19,7 +19,8 @@ $entradaOK = true; // Variable que nos indica que todo va bien
 //Array donde recogemos los mensajes de error
 $aError = [
     'usuario' => "",
-    'contrasena' => ""];
+    'contrasena' => "",
+    'usuarioContrasena' => ""];
 
 // Comprueba si el boton login fue pulsado
 if (isset($_REQUEST["login"])) {
@@ -27,7 +28,7 @@ if (isset($_REQUEST["login"])) {
     $aError["usuario"] = validacionFormularios::comprobarAlfaNumerico($_REQUEST["usuario"], 1000, 1, 1);
     $aError["contrasena"] = validacionFormularios::comprobarAlfaNumerico($_REQUEST["contrasena"], 1000, 1, 1);
     //validar que el usuario existe, y en caso que si se crea un usuario en la sesion
-    $aError["contrasena"] = UsuarioPDO::validarUsuario($_REQUEST["usuario"],$_REQUEST["contrasena"]);
+    $aError["usuarioContrasena"] = UsuarioPDO::validarUsuario($_REQUEST["usuario"],$_REQUEST["contrasena"]);
 
     foreach ($aError as $value) {
         if (!empty($value)) {
@@ -44,7 +45,7 @@ else {
 if ($entradaOK) {
     
     //actualizamos los datos del usuario
-    UsuarioPDO::modificarUsuario();
+    //UsuarioPDO::modificarUsuario();
 
     //redirigir el usuario al indice privado
     $_SESSION['paginaEnCurso']='inicioPrivado';

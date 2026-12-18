@@ -1,5 +1,7 @@
 <?php
-
+ini_set('display_errors', 1);
+ini_set('display_startup_errors', 1);
+error_reporting(E_ALL);
 // Configuracion de la aplicacion
 require_once 'config/confAPP.php';
 require_once 'config/configDBPDO.php';

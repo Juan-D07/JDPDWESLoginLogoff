@@ -31,6 +31,10 @@ class UsuarioPDO implements UsuarioDB{
    }
     
     public static function altaUsuario(){
+        
+    }
+    
+    public static function modificarUsuario(){
         $sqlUpdate = <<<sql
             UPDATE T01_Usuario
             SET T01_DescUsuario = :descUsuario, 
@@ -40,15 +44,11 @@ class UsuarioPDO implements UsuarioDB{
         sql;
         
         DBPDO::ejecutarConsulta($sqlUpdate, [
-            ':descUsuario'=>$_SESSION['usuarioJDPDWESLoginLogoff'].getDescUsuario(),
-            ':numConexiones'=>$_SESSION['usuarioJDPDWESLoginLogoff'].getNumAccesos(),
-            ':fechaUltimaConexion'=>$_SESSION['usuarioJDPDWESLoginLogoff'].getFechaHoraUltimaConexion(),
-            ':codUsuario'=>$_SESSION['usuarioJDPDWESLoginLogoff'].getCodUsuario()]
+            ':descUsuario'=>$_SESSION['usuarioJDPDWESLoginLogoff']->getDescUsuario(),
+            ':numConexiones'=>$_SESSION['usuarioJDPDWESLoginLogoff']->getNumAccesos(),
+            ':fechaUltimaConexion'=>$_SESSION['usuarioJDPDWESLoginLogoff']->getFechaHoraUltimaConexion(),
+            ':codUsuario'=>$_SESSION['usuarioJDPDWESLoginLogoff']->getCodUsuario()]
                 );
-        
-    }
-    
-    public static function modificarUsuario(){
     }
     
     public static function borrarUsuario(){

@@ -27,7 +27,18 @@
                 if (is_array($contenido)) {
                     $contenido = "<pre>" . print_r($contenido, true) . "</pre>";
                 }
-                echo "<li><span style='color:blue;font-weight:bold'>$nombre : </span> $contenido</li>";
+                else if($contenido instanceof Usuario ){
+                    
+                    echo "<li><span style='color:blue;font-weight:bold'> Codigo de Usuario: </span>". $contenido->getCodUsuario() ."</li>";
+                    echo "<li><span style='color:blue;font-weight:bold'> Descripcion: </span>". $contenido->getDescUsuario() ."</li>";
+                    echo "<li><span style='color:blue;font-weight:bold'> Numero de Conexiones: </span>". $contenido->getNumAccesos() ."</li>";
+                    echo "<li><span style='color:blue;font-weight:bold'> Fecha de ultima Conexion: </span>". $contenido->getFechaHoraUltimaConexion()->format('Y-m-d H:i:s') ."</li>";
+                    echo "<li><span style='color:blue;font-weight:bold'> Fecha de ultima Conexion Anterior: </span>". $contenido->getFechaHoraUltimaConexionAnterior() ."</li>";
+                    echo "<li><span style='color:blue;font-weight:bold'> Perfil: </span>". $contenido->getPerfil() ."</li>";
+                }
+                else{
+                    echo "<li><span style='color:blue;font-weight:bold'>$nombre : </span> $contenido</li>";
+                }
             }
             echo "</ul>";
         } else {
